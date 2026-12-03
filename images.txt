@@ -17,7 +17,7 @@ traefik
 treafik:3
 traefik/whoami
 
-#openlistteam/openlist:latest-aio
+openlistteam/openlist:latest-aio
 #listmonk/listmonk
 
 #filebrowser/filebrowser
